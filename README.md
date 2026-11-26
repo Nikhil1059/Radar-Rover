@@ -115,6 +115,17 @@ Im including this cause I learned CAD just to make this:
 
 <img src="CAD/Cad.png" alt="CAD" width="500">
 
+This is the circuit I made on a perfboard which is the reason for not incluing a circuit :/
+
+<img src="Devlogs/Images/circuit.jpg" alt="CAD" width="500">
+
+
+This is he finished product. I know it looks shabby and and Im the reason for that im a very lazy photographer.
+
+<img src="Devlogs/Images/1.jpg" alt="CAD" width="500">
+
+
+
 
 
      
