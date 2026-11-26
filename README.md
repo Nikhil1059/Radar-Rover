@@ -113,7 +113,7 @@ Now, use your keyboard control terminal (i, j, l, k) to drive the rover around y
 
 Im including this cause I learned CAD just to make this:
 
-<img src="CAD.png" alt="CAD" width="500">
+<img src="CAD/Cad.png" alt="CAD" width="500">
 
 
 
