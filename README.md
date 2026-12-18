@@ -113,7 +113,7 @@ Now, use your keyboard control terminal (i, j, l, k) to drive the rover around y
 
 Btw this is the Cad source url. Its onshape btw:
 
-https://cad.onshape.com/documents/e6cedc56e14817ab383d8713/w/6734c10881b8c8cbbef8676e/e/f3fd403930408769adf5877b
+https://cad.onshape.com/documents/e6cedc56e14817ab383d8713/w/6734c10881b8c8cbbef8676e/e/f3fd403930408769adf5877b?renderMode=0&uiState=6b2567be89f1e413b29e8498
 
 Im including this cause I learned CAD just to make this:
 
